@@ -1,6 +1,6 @@
 # Live audit ledger
 
-**Status: WARN** · data as of 2026-12-16 12:04 ET · [run log](https://github.com/zichenzzhao/zichenzzhao/actions/runs/49854190402)
+**Status: WARN** · data as of 2026-12-16 18:23 ET · [run log](https://github.com/zichenzzhao/zichenzzhao/actions/runs/49930988556)
 
 Source: GitHub `zichenzzhao/*` (fresh clone each run). Every number on the profile is recomputed from these exact commits by [`scripts/update_stats.py`](../scripts/update_stats.py). Repos are private; this ledger publishes counts and commit SHAs only.
 
@@ -13,7 +13,7 @@ Source: GitHub `zichenzzhao/*` (fresh clone each run). Every number on the profi
 | `engineerhub` | `fc27677` | 2026-10-26 | 22 | 19 | 0 | 3 | 0 |
 | `MAPLAB_Database` | `18c5305` | 2026-11-12 | 98 | 95 | 0 | 3 | 8 |
 | `MAPLAB_MNE` | `ff84216` | 2026-11-11 | 152 | 149 | 0 | 3 | 3 |
-| `maplab_web` | `82891fc` | 2026-10-27 | 67 | 64 | 0 | 3 | 0 |
+| `maplab_web` | `6c596d7` | 2026-12-16 | 70 | 67 | 0 | 3 | 0 |
 | `redcap-config` | `659b4eb` | 2026-10-26 | 6 | 3 | 0 | 3 | 0 |
 | `ReMAP` | `00bae6b` | 2026-10-26 | 8 | 5 | 0 | 3 | 0 |
 | `Synthetic_EEG_Cocaine` | `6401570` | 2026-10-26 | 38 | 35 | 0 | 3 | 0 |
@@ -29,7 +29,7 @@ Only the first column is shown on the profile. A row reconciles when the buckets
 | `engineerhub` | 27,569 | 13,242 | 1,094 | 0 | 4,026 | 8,824 | 0 | 0 | 383 | ✅ |
 | `MAPLAB_Database` | 124,948 | 89,534 | 8,992 | 0 | 6,346 | 17,091 | 1,346 | 0 | 1,639 | ✅ |
 | `MAPLAB_MNE` | 7,976,977 | 88,204 | 11,957 | 5,842 | 315,213 | 6,666,607 | 3,590 | 884,834 | 730 | ✅ |
-| `maplab_web` | 70,726 | 11,493 | 2,117 | 0 | 7,778 | 44,720 | 48 | 0 | 4,570 | ✅ |
+| `maplab_web` | 70,759 | 11,522 | 2,117 | 0 | 7,778 | 44,723 | 48 | 0 | 4,571 | ✅ |
 | `redcap-config` | 898 | 464 | 409 | 0 | 0 | 0 | 0 | 0 | 25 | ✅ |
 | `ReMAP` | 2,305 | 309 | 350 | 0 | 0 | 0 | 0 | 1,410 | 236 | ✅ |
 | `Synthetic_EEG_Cocaine` | 1,132,330 | 0 | 546 | 84,555 | 5,002 | 1,039,699 | 0 | 0 | 2,528 | ✅ |
@@ -47,4 +47,4 @@ Only the first column is shown on the profile. A row reconciles when the buckets
 - **Flags**: any single commit over 10,000 counted lines or any file over 3,000 lines is flagged until reviewed.
 - **Status**: PASS = everything reconciles and every flag is reviewed. WARN = unreviewed flags. FAIL = a repo was unreachable or a ledger does not reconcile.
 
-Fingerprint: `7c0e4c98c622ddc4`
+Fingerprint: `8c28f40e08317973`
