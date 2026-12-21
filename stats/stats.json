@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-21T08:30:08-05:00",
+  "generated": "2026-12-21T16:47:25-05:00",
   "status": "WARN",
   "source": "GitHub `zichenzzhao/*` (fresh clone each run)",
-  "data_fingerprint": "8c28f40e08317973",
+  "data_fingerprint": "8214cb1757f71703",
   "source_fingerprint": "56c9eaba3187c653",
   "totals": {
     "repos": 9,
-    "commits_mine": 384,
-    "lines_added_mine": 211169,
+    "commits_mine": 385,
+    "lines_added_mine": 219399,
     "lines_deleted_mine": 74332,
-    "code_lines_head": 127773
+    "code_lines_head": 135178
   },
   "monthly_commits_mine": {
     "2026-04": 36,
@@ -20,7 +20,7 @@
     "2026-09": 81,
     "2026-10": 70,
     "2026-11": 32,
-    "2026-12": 3
+    "2026-12": 4
   },
   "repos": [
     {
@@ -212,41 +212,41 @@
     },
     {
       "repo": "MAPLAB_MNE",
-      "head": "ff84216252cd",
-      "head_date": "2026-11-11",
-      "commits_all": 152,
-      "commits_mine": 149,
+      "head": "917e54659e98",
+      "head_date": "2026-12-21",
+      "commits_all": 153,
+      "commits_mine": 150,
       "commits_others": 0,
       "commits_mirror": 3,
       "commits_merge": 3,
-      "lines_added_mine": 88204,
+      "lines_added_mine": 96434,
       "lines_deleted_mine": 16285,
       "ledger_added": {
-        "code": 88204,
-        "docs_config": 11957,
+        "code": 96434,
+        "docs_config": 12530,
         "notebook": 5842,
-        "data_or_binary": 315213,
+        "data_or_binary": 330409,
         "excluded_dir": 6666607,
-        "generated": 3590,
+        "generated": 3628,
         "vendored": 884834,
-        "other": 730
+        "other": 5168
       },
-      "ledger_raw_added": 7976977,
-      "binary_file_changes": 3643,
-      "active_days": 45,
+      "ledger_raw_added": 8005452,
+      "binary_file_changes": 3680,
+      "active_days": 46,
       "first_commit": "2026-04-02",
-      "last_commit": "2026-11-11",
-      "code_lines_head": 63580,
-      "code_files_head": 267,
-      "test_files": 46,
+      "last_commit": "2026-12-21",
+      "code_lines_head": 70985,
+      "code_files_head": 286,
+      "test_files": 47,
       "notebook_only": false,
       "languages": {
-        "Python": 63294,
+        "Python": 70699,
         "YAML": 3258,
-        "Markdown": 1720,
+        "Markdown": 2223,
         "Shell": 286
       },
-      "generated_files_excluded": 7,
+      "generated_files_excluded": 8,
       "tags": [
         "phase2-preintegration",
         "phase2-closed-3a32629e",
